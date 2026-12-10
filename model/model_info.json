@@ -1,0 +1,37 @@
+{
+  "model_name": "Gradient boosting",
+  "features": [
+    "lag24",
+    "lag48",
+    "lag168",
+    "same_hour_week",
+    "mean_prev_day",
+    "std_week",
+    "hour_sin",
+    "hour_cos",
+    "workday",
+    "workday_lag24",
+    "workday_lag168",
+    "log_area",
+    "log_intensity"
+  ],
+  "history_hours": 192,
+  "thresholds": {
+    "warning_high": 0.4305704783114246,
+    "critical_high": 1.267736040936337,
+    "unusual_low": -0.6112835258314694
+  },
+  "benchmarks": {
+    "daily_kwh_per_m2": {
+      "p25": 0.16904260331150023,
+      "p50": 0.33579293045965747,
+      "p75": 0.5706289404473455
+    },
+    "off_hours_ratio": {
+      "p25": 0.5503496454757302,
+      "p50": 0.6705396218592472,
+      "p75": 0.8138804785963354
+    }
+  },
+  "sklearn_version": "1.6.1"
+}
